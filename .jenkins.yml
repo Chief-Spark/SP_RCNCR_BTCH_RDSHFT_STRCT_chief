@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # DATABASE-REDSHIFT - Unificacion+Ordenamiento STRCT (tablas / catalogo / vistas)
 version: 1.0.0
 global:
@@ -8,10 +7,3 @@ global:
   language: redshift
   jdk: 8
   order: 1
-=======
-tech: database
-language: redshift
-application: dba_rncr_batch
-type: struct
-order: 1
->>>>>>> fd6387b (Despliegue inicial)
