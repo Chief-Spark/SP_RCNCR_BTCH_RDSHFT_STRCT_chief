@@ -1,5 +1,8 @@
 cat_tipo_punto_interes.sql
 cat_causal_inconsistencia.sql
+tbl_validacion_inconsistencias.sql
+tbl_validacion_sin_datos.sql
+tbl_validacion_con_datos.sql
 tbl_entorno_inconsistencias.sql
 tbl_entorno_sin_datos.sql
 tbl_entorno_con_datos.sql
