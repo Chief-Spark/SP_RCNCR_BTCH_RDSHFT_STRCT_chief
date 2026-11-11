@@ -21,3 +21,4 @@ tbl_validacion_sin_datos.sql
 tbl_validacion_inconsistencias.sql
 cat_causal_inconsistencia.sql
 cat_tipo_punto_interes.sql
+mock_numeros.sql
