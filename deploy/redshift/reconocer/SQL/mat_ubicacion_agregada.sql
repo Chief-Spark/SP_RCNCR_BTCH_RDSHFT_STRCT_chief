@@ -56,3 +56,4 @@ DISTSTYLE KEY DISTKEY (info_basica)
 SORTKEY (info_basica, ubicacion_dato);
 
 GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.mat_ubicacion_agregada TO ROLE edf_users;
+GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.mat_ubicacion_agregada TO user_sp;

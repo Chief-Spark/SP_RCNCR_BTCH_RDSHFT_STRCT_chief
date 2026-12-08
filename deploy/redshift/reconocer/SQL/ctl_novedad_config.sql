@@ -24,3 +24,4 @@ CREATE TABLE IF NOT EXISTS bdm_datos.ctl_novedad_config (
 DISTSTYLE ALL;
 
 GRANT SELECT ON bdm_datos.ctl_novedad_config TO ROLE edf_users;
+GRANT SELECT ON bdm_datos.ctl_novedad_config TO user_sp;

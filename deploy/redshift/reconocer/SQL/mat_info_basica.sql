@@ -49,3 +49,4 @@ DISTSTYLE KEY DISTKEY (id)
 SORTKEY (id);
 
 GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.mat_info_basica TO ROLE edf_users;
+GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.mat_info_basica TO user_sp;

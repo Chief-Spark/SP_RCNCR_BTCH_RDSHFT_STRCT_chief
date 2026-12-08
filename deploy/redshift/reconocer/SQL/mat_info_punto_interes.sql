@@ -37,3 +37,4 @@ DISTSTYLE KEY DISTKEY (ubicacion_id)
 SORTKEY (ubicacion_id, id);
 
 GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.mat_info_punto_interes TO ROLE edf_users;
+GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.mat_info_punto_interes TO user_sp;

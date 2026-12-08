@@ -13,8 +13,9 @@
 -- s3_uri no viene en el JSON: lo agrega el SP con la ruta que recibio.
 --
 -- Idempotente (CREATE TABLE IF NOT EXISTS). UTF-8 sin BOM. ASCII sin acentos.
--- Nunca GRANT ... TO PUBLIC: los permisos van al rol edf_users, el mismo que
--- usan los procesos del Batch (user_sp lo hereda).
+-- Nunca GRANT ... TO PUBLIC: los permisos van al rol edf_users y, directo, a
+-- user_sp (usuario de la Data API de la Step Function; no es miembro de
+-- edf_users).
 -- Tabla pequena (una fila por corrida): DISTSTYLE ALL.
 -- ============================================================
 
@@ -30,3 +31,4 @@ DISTSTYLE ALL
 SORTKEY (run_id);
 
 GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.ctl_novedad TO ROLE edf_users;
+GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.ctl_novedad TO user_sp;

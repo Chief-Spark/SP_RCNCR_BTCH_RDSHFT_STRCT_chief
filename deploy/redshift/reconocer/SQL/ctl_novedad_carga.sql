@@ -42,3 +42,4 @@ DISTSTYLE ALL
 SORTKEY (inicio);
 
 GRANT SELECT, INSERT, UPDATE ON bdm_datos.ctl_novedad_carga TO ROLE edf_users;
+GRANT SELECT, INSERT, UPDATE ON bdm_datos.ctl_novedad_carga TO user_sp;
