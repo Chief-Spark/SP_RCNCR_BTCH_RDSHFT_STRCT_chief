@@ -1,2 +1,13 @@
 cat_tipo_punto_interes.sql
 mock_numeros.sql
+ctl_novedad.sql
+ctl_novedad_llave.sql
+ctl_novedad_config.sql
+ctl_novedad_carga.sql
+mat_info_basica.sql
+mat_info_ubicacion.sql
+mat_info_actividad_economica.sql
+mat_ubicacion_agregada.sql
+mat_info_contactabilidad.sql
+mat_info_punto_interes.sql
+mat_info_movilidad.sql
