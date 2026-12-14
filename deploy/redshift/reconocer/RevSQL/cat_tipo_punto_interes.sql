@@ -1,7 +1,7 @@
 -- SLCOPRBA-1580 | Rollback seguro del catalogo (antes: DROP TABLE IF EXISTS)
 -- Rollback de cat_tipo_punto_interes.sql
 -- ============================================================
--- ROLLBACK SEGURO: borra bdm_tempo.cat_tipo_punto_interes SOLO SI ESTA VACIA.
+-- ROLLBACK SEGURO: borra bdm_datos.cat_tipo_punto_interes SOLO SI ESTA VACIA.
 --
 -- Por que: Jenkins corre RLLBCK_PRECHECK -> DPLY -> RLLBCK_FINAL -> DPLY en
 -- cada despliegue y compara el esquema antes (DDL_1) y despues (DDL_3) del
@@ -51,6 +51,6 @@ BEGIN
 END;
 $$;
 
-CALL bdm_datos.sp_tmp_drop_si_vacia('bdm_tempo', 'cat_tipo_punto_interes');
+CALL bdm_datos.sp_tmp_drop_si_vacia('bdm_datos', 'cat_tipo_punto_interes');
 
 DROP PROCEDURE bdm_datos.sp_tmp_drop_si_vacia(VARCHAR, VARCHAR);

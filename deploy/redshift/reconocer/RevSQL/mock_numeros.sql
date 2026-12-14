@@ -1,1 +1,1 @@
-DROP TABLE IF EXISTS bdm_tempo.mock_numeros;
+DROP TABLE IF EXISTS bdm_datos.mock_numeros;

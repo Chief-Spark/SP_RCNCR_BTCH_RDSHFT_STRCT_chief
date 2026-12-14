@@ -8,13 +8,13 @@
 -- again without creating duplicates.
 -- DISTSTYLE ALL: tiny table read by every export procedure; a copy on each
 -- node avoids redistribution in those joins.
-CREATE TABLE IF NOT EXISTS bdm_tempo.mock_numeros (
+CREATE TABLE IF NOT EXISTS bdm_datos.mock_numeros (
     numero INTEGER NOT NULL,
     PRIMARY KEY (numero)
 )
 DISTSTYLE ALL;
 
-INSERT INTO bdm_tempo.mock_numeros (numero)
+INSERT INTO bdm_datos.mock_numeros (numero)
 SELECT NUEVOS.numero
 FROM (
     SELECT 1 AS numero
@@ -40,6 +40,6 @@ FROM (
 ) NUEVOS
 WHERE NOT EXISTS (
     SELECT 1
-    FROM bdm_tempo.mock_numeros MNUM
+    FROM bdm_datos.mock_numeros MNUM
     WHERE MNUM.numero = NUEVOS.numero
 );
