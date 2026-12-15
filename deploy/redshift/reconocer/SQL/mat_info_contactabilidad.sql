@@ -38,5 +38,6 @@ CREATE TABLE IF NOT EXISTS bdm_datos.mat_info_contactabilidad (
 DISTSTYLE KEY DISTKEY (ubicacion_id)
 SORTKEY (ubicacion_id);
 
-GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.mat_info_contactabilidad TO ROLE edf_users;
+GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.mat_info_contactabilidad TO ROLE rol_copy;
+GRANT SELECT ON bdm_datos.mat_info_contactabilidad TO ROLE rol_sp;
 GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.mat_info_contactabilidad TO user_sp;

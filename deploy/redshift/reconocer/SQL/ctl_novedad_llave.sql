@@ -23,5 +23,6 @@ CREATE TABLE IF NOT EXISTS bdm_datos.ctl_novedad_llave (
 )
 DISTSTYLE ALL;
 
-GRANT SELECT ON bdm_datos.ctl_novedad_llave TO ROLE edf_users;
+GRANT SELECT ON bdm_datos.ctl_novedad_llave TO ROLE rol_copy;
+GRANT SELECT ON bdm_datos.ctl_novedad_llave TO ROLE rol_sp;
 GRANT SELECT ON bdm_datos.ctl_novedad_llave TO user_sp;

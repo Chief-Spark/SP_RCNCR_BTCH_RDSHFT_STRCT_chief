@@ -48,5 +48,6 @@ CREATE TABLE IF NOT EXISTS bdm_datos.mat_info_basica (
 DISTSTYLE KEY DISTKEY (id)
 SORTKEY (id);
 
-GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.mat_info_basica TO ROLE edf_users;
+GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.mat_info_basica TO ROLE rol_copy;
+GRANT SELECT ON bdm_datos.mat_info_basica TO ROLE rol_sp;
 GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.mat_info_basica TO user_sp;

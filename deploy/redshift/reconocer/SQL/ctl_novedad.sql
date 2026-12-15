@@ -13,9 +13,9 @@
 -- s3_uri no viene en el JSON: lo agrega el SP con la ruta que recibio.
 --
 -- Idempotente (CREATE TABLE IF NOT EXISTS). UTF-8 sin BOM. ASCII sin acentos.
--- Nunca GRANT ... TO PUBLIC: los permisos van al rol edf_users y, directo, a
--- user_sp (usuario de la Data API de la Step Function; no es miembro de
--- edf_users).
+-- Nunca GRANT ... TO PUBLIC: los permisos van a los roles estandar del DBA
+-- (Confluence EDRSL 350060685): rol_copy escribe (COPY de la Step Function) y
+-- rol_sp lee (SP de productos). Se mantiene el GRANT directo a user_sp (DEV).
 -- Tabla pequena (una fila por corrida): DISTSTYLE ALL.
 -- ============================================================
 
@@ -30,5 +30,6 @@ CREATE TABLE IF NOT EXISTS bdm_datos.ctl_novedad (
 DISTSTYLE ALL
 SORTKEY (run_id);
 
-GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.ctl_novedad TO ROLE edf_users;
+GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.ctl_novedad TO ROLE rol_copy;
+GRANT SELECT ON bdm_datos.ctl_novedad TO ROLE rol_sp;
 GRANT SELECT, INSERT, UPDATE, DELETE ON bdm_datos.ctl_novedad TO user_sp;
